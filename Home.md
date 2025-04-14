@@ -2,7 +2,7 @@
 
 Los elementos trabajados durante el semestre pasado fueron los siguientes:
 
-* [Notas proyecto Hito N°1 del semestre 2024-2](notas-proyecto-hito-N°1)
+* [Notas proyecto Hito N°1 del semestre 2024-2](notas-proyecto-hito-N°1-(202402))
 
 * [Objetivos y criterios de éxito](objetivos-y-criterios-de-éxito)
 
