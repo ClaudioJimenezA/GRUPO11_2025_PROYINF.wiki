@@ -9,6 +9,6 @@ Los elementos trabajados durante el semestre pasado fueron los siguientes:
 * [Actores relevantes y Diagrama de contexto 2024-2](actores-relevantes-y-diagrama-de-contexto-202402)
 
 * [Modelo de dominio 2024-2](modelo-de-dominio-202402)
-* [README - Hito Nº5](README-hito-Nº5-(entrega-final))
+* [Como correr el proyecto de Analisis 2024-2](Como-correr-el-proyecto-antiguo-202402)
 * [Servicios](Servicios) 
 * [Resultados finales](resultados-finales)
