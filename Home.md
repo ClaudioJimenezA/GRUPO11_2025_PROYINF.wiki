@@ -11,4 +11,4 @@ Los elementos trabajados durante el semestre pasado fueron los siguientes:
 * [Modelo de dominio 2024-2](modelo-de-dominio-202402)
 * [Como correr el proyecto de Analisis 2024-2](Como-correr-el-proyecto-antiguo-202402)
 * [Servicios 2024-2](Servicios-202402) 
-* [Resultados finales](resultados-finales)
+* [Conclusiones proyecto de analisis y diseño de software 2024-2](Conclusiones-proyecto-de-analisis-y-diseño-de-software-202402)
