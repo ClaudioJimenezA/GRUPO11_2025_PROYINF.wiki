@@ -6,7 +6,7 @@ Los elementos trabajados durante el semestre pasado fueron los siguientes:
 
 * [Objetivos y criterios de éxito del semestre 2024-2](objetivos-y-criterios-de-éxito-202402)
 
-* [Actores relevantes y Diagrama de contexto](actores-relevantes-y-diagrama-de-contexto)
+* [Actores relevantes y Diagrama de contexto 2024-2](actores-relevantes-y-diagrama-de-contexto-202402)
 
 * [Modelo de dominio](modelo-de-dominio)
 
