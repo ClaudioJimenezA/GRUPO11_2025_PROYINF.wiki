@@ -8,7 +8,7 @@ Los elementos trabajados durante el semestre pasado fueron los siguientes:
 
 * [Actores relevantes y Diagrama de contexto 2024-2](actores-relevantes-y-diagrama-de-contexto-202402)
 
-* [Modelo de dominio](modelo-de-dominio)
+* [Modelo de dominio](modelo-de-dominio-202402)
 
 * [README - Hito Nº3](README-hito-Nº3) 
 * [README - Hito Nº4](README-hito-Nº4) 
