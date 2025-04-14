@@ -6,7 +6,7 @@ Herramientas IA sugeridas: llama, Claude, LLMs agrícolas, Deepseek,Google AI St
 * Copias de seguridad: 3 copias, 2 en bases distintas y una encriptada en la misma base.(Objetivo secundario del proyecto)
 * ¿Donde consultar información para el análisis climático? buscar en agromet.cl
 * Que la búsqueda este ordenada el niveles y subniveles.
-*Herramientas recomendadas en general = Moodle o parecidos, Deepl para la traducción automatica, pandas for webscrapping.
+*Herramientas recomendadas en general = Moodle o parecidos, Deepl para la traducción automatica, pandas,**BeautifulSoup**,Selenium,Scrapy webscrapping.
 *Control de acceso.
 * WCAG
 * Idiomas objetivos español, inglés y francés.
