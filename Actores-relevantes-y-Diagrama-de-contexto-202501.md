@@ -7,4 +7,4 @@
 
 
 ## El diagrama de contexto creado según estos actores es:
-![OPsf5LE](https://github.com/user-attachments/assets/2f7aa207-d724-4833-bb79-
+![OPsf5LE](https://github.com/user-attachments/assets/2f7aa207-d724-4833-bb79-469ee4976f3a)
