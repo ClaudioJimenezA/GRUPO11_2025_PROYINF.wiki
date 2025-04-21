@@ -14,4 +14,3 @@
 * [Conclusiones proyecto de analisis y diseño de software 2024-2](Conclusiones-proyecto-de-analisis-y-diseño-de-software-202402)
 ## Los elementos que vamos a trabajar durante este semestre en Ingenieria de Software
 * [Requisitos proyecto Ingeniería de Software 2025-1](Requisitos-Proyecto-Ingenieria-de-software-202501)
-* [Actores relevantes y Diagrama de contexto 2025‐01](Actores-relevantes-y-Diagrama-de-contexto-202501)
