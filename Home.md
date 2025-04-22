@@ -15,3 +15,4 @@
 ## Elementos trabajados durante 2025-1:
 * [Requisitos proyecto Ingeniería de Software 2025-1](Requisitos-Proyecto-Ingenieria-de-software-202501)
 * [Actores relevantes y Diagrama de contexto 2025‐1](Actores-relevantes-y-Diagrama-de-contexto-2025‐1)
+* [Escala de Story Points 2025‐1](Escala-de-Story-Points-2025‐1)
