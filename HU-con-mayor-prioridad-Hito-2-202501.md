@@ -5,7 +5,7 @@
 
 ---
 
-### 🧾 Justificación
+### Justificación
 Esta historia de usuario está posicionada dentro de la segunda seccion de prioridad dentro de los requerimientos del cliente. Su desarrollo permitirá procesar información útil para realizar futuras actualizaciones en otras HU y requerimientos, optimizando tiempo y esfuerzo. Su bajo costo en SP (3) y alto impacto la convierten en una pieza vital para el avance del proyecto.
 
 
