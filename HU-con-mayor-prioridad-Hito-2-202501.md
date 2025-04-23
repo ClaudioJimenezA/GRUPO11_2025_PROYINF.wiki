@@ -12,27 +12,27 @@ Esta historia de usuario está posicionada dentro de la segunda seccion de prior
 
 ---
 
-### 📌 Secciones HU2
+### Secciones HU2
 
 #### 🔍 Análisis y Diseño
 - Definir tipos de filtros que se podrán aplicar: plagas, enfermedades, clima, cultivos, etc.
 - Diseñar el esquema de datos que soporte el uso de múltiples filtros.
 - Establecer las reglas de combinación entre filtros.
 
-#### 🛠️ Backend
+#### Backend
 - Implementar la lógica de actualización dinámica para los filtros.
 - Validar los filtros ingresados por el usuario para evitar errores o inconsistencias.
 
-#### 🎨 Frontend
+#### Frontend
 - Diseñar y desarrollar el formulario de filtros.
 - Visualizar los resultados obtenidos según los filtros aplicados.
 
-#### 🧪 Pruebas
+#### Pruebas
 - Crear y ejecutar casos de prueba, como:
   - Búsqueda con un solo filtro.
   - Búsqueda combinando múltiples filtros.
   - Modificación de filtros y actualización en tiempo real de los resultados.
 
-#### 📚 Documentación
+#### Documentación
 - Documentar los archivos creados en backend y frontend.
 - Documentar el flujo de usuario para la funcionalidad de búsqueda filtrada.
