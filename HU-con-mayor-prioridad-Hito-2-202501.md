@@ -14,7 +14,7 @@ Esta historia de usuario está posicionada dentro de la segunda seccion de prior
 
 ### Secciones HU2
 
-#### 🔍 Análisis y Diseño
+#### Análisis y Diseño
 - Definir tipos de filtros que se podrán aplicar: plagas, enfermedades, clima, cultivos, etc.
 - Diseñar el esquema de datos que soporte el uso de múltiples filtros.
 - Establecer las reglas de combinación entre filtros.
