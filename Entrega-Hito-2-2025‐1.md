@@ -22,7 +22,7 @@ En esta sección dejamos consolidado todo el trabajo realizado para la entrega d
 
 ## Historias de usuario
 Cada historia de usuario tiene su clasificacion como *tag* y la justificación de su clasificación como comentario.
-- **Estimaciones de HU**: [Ver entrada](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/issues)
+- **Listado de HU**: [Ver entrada](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/issues)
 
 ---
 
