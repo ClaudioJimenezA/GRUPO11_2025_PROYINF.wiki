@@ -1,5 +1,3 @@
-### Historia de Usuario con Mayor Prioridad
-
 **HU Prioritaria:** HU3.1 - Generación de boletines
 
 ---
