@@ -1,7 +1,7 @@
 # Wiki Proyecto Grupo 11
 
 ## Entrega Hitos:
-*[Entrega Hito 2 2025-1](Entrega-Hito-2-2025‐1)
+* [Entrega Hito 2 2025-1](Entrega-Hito-2-2025‐1)
 
 ## Elementos trabajados durante 2025-1:
 * [Requisitos proyecto Ingeniería de Software 2025-1](Requisitos-Proyecto-Ingenieria-de-software-202501)
