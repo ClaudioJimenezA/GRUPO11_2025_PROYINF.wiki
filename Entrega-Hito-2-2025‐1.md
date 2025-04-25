@@ -33,7 +33,7 @@ Cada historia de usuario tiene su clasificacion como *tag* y la justificación d
 ---
 
 ## Otros puntos importantes
-- **Como correr el codigo**: [Ver entrada](Como-correr-el-codigo-del-proyecto-2025-1)
+- **Como correr el codigo**: [Ver entrada](Como-correr-el-codigo-del-proyecto-2025‐1)
 
 ---
 
