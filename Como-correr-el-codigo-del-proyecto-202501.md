@@ -1,0 +1,1 @@
+* Primero hay que clonar el código del proyecto en el equipo o descargar los archivos nuevos o que fueron modificados en caso de ya tener el código en el equipo. Para esto se recomienda el uso de Github Desktop para gestionar las descargas cada que ocurre un nuevo cambio.
