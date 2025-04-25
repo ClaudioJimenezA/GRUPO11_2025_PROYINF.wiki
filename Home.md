@@ -6,7 +6,7 @@
 ## Elementos trabajados durante 2025-1:
 * [Requisitos proyecto Ingeniería de Software 2025-1](Requisitos-Proyecto-Ingenieria-de-software-2025-1)
 
-* [Objetivos y criterios de éxito 2025‐1](Objetivos-y-criterios-de-éxito-202501)
+* [Objetivos y criterios de éxito 2025‐1](Objetivos-y-criterios-de-éxito-2025-1)
 
 * [Actores relevantes y Diagrama de contexto 2025‐1](Actores-relevantes-y-Diagrama-de-contexto-202501)
 
