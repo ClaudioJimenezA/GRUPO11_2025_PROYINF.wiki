@@ -1,6 +1,6 @@
 # Entrega Hito 2
 
-En esta sección dejamos consolidado todo el trabajo realizado para la entrega del **Hito 2** de nuestro proyecto. Cada uno de los apartados pedidos en la pauta se ha trabajado de manera individual en la Wiki, y aquí agrupamos los accesos directos a cada uno para su fácil revisión.
+En esta sección dejamos consolidado todo el trabajo realizado para la entrega del **Hito 2** del proyecto. Cada uno de los apartados pedidos se ha trabajado en la Wiki, y aquí agrupamos los accesos directos a cada uno para su fácil revisión.
 
 ---
 
