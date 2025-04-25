@@ -24,3 +24,4 @@
 * [Escala de Story Points 2025‐1](Escala-de-Story-Points-2025‐1)
 
 * [HU con mayor prioridad Hito 2 2025-1](HU-con-mayor-prioridad-Hito-2-202501)
+* [Como correr el código del proyecto 2025-1](Como-correr-el-codigo-del-proyecto-202501)
