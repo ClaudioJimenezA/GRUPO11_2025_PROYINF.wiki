@@ -4,7 +4,7 @@
 
 ### Justificación
 
-HU3.1 se considera la historia de usuario con mayor prioridad ya que corresponde directamente al núcleo funcional del proyecto: la **generación de boletines**. Esta historia es fundamental, pues permite establecer la base sobre la cual se construirán otras funcionalidades críticas, como:
+La HU3.1 se considera la historia de usuario con mayor prioridad ya que corresponde directamente al núcleo funcional del proyecto: la **generación de boletines**. Esta historia es fundamental, pues permite establecer la base sobre la cual se construirán otras funcionalidades críticas, como:
 
 - Notificación de nuevos boletines a los usuarios,
 - Inserción de gráficos y tablas con información analizada,
