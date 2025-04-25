@@ -1,12 +1,10 @@
 * Primero hay que clonar el código del proyecto en el equipo o descargar los archivos nuevos o que fueron modificados en caso de ya tener el código en el equipo. Para esto se recomienda el uso de Github Desktop para gestionar las descargas cada que ocurre un nuevo cambio.
 
-Perfecto, Claudio. A continuación, te detallo paso a paso cómo ejecutar tu proyecto Django desde cero. Incluyo desde la instalación de Python hasta levantar el servidor de desarrollo, con una guía clara, ordenada y lista para producción o desarrollo local.
-
 ---
 
 ##  1. Versión de Python recomendada
 
-Tu proyecto está basado en **Django 5.1.3**, por lo tanto la **versión recomendada de Python** es:
+El proyecto está basado en **Django 5.1.3**, por lo tanto la **versión recomendada de Python** es:
 
 ```bash
 Python 3.10.x o 3.11.x
@@ -36,24 +34,14 @@ venv\Scripts\activate      # En Windows
 Ya con el entorno virtual activo:
 
 ```bash
-pip install --upgrade pip setuptools wheel
+pip install --upgrade pip setuptools wheel  ###opcional
 pip install -r requirements.txt
 ```
 
 ---
 
-##  4. Configurar archivos necesarios (si aplica)
 
-Asegúrate de tener:
-
-- `manage.py`
-- Carpeta del proyecto (con `settings.py`)
-- Base de datos (si no es SQLite, configura `DATABASES` en `settings.py`)
-- Archivos estáticos/media bien configurados si usarás imágenes
-
----
-
-## 5. Aplicar migraciones
+## 4. Aplicar migraciones
 
 Esto crea o actualiza las tablas en tu base de datos según los modelos de tus apps Django.
 
@@ -63,7 +51,7 @@ python manage.py migrate
 ```
 
 ---
-
+También, si esta en Linux, puede ejecutar bash manage.bash donde se encuentra en estos mismos comandos
 ## 🚀 7. Levantar el servidor de desarrollo
 
 ```bash
