@@ -27,13 +27,13 @@ Cada historia de usuario tiene su clasificacion como *tag* y la justificación d
 ---
 
 ## Desarrollo de Código y HU Seleccionada
-- **Justificación de la HU de mayor prioridad**: [Ver entrada](HU-con-mayor-prioridad-Hito-2-202501)
+- **Justificación de la HU de mayor prioridad**: [Ver entrada](HU-con-mayor-prioridad-Hito-2-2025-1)
 - **Código desarrollado y subida a la plataforma**: [Ver entrada](link-a-la-entrada-codigo-hu)
 
 ---
 
 ## Otros puntos importantes
-- **Como correr el codigo**: [Ver entrada](Como-correr-el-codigo-del-proyecto-202501)
+- **Como correr el codigo**: [Ver entrada](Como-correr-el-codigo-del-proyecto-2025-1)
 
 ---
 
