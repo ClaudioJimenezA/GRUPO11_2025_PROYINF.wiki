@@ -17,7 +17,7 @@ El sistema **VIGIFIA** entrega los **Boletines** y la **información procesada**
 
 ---
 
-Este flujo secuencial refleja cómo la información se mueve desde las fuentes originales hasta los usuarios finales, pasando por etapas de gestión, creación y almacenamiento dentro del ecosistema **VIGIFIA**. Los administradores supervisan el proceso en su totalidad, mientras que los colaboradores son responsables de transformar la información bruta en boletines estructurados y listos para su distribución.
+Este flujo secuencial refleja cómo la información se mueve desde las fuentes originales hasta los usuarios finales, pasando por etapas de gestión, creación y almacenamiento dentro del sistema **VIGIFIA**. Los administradores supervisan y gestionan el proceso, mientras que los colaboradores son responsables de transformar la información bruta en boletines estructurados y listos para su distribución.
 
 
 ![proceso](https://github.com/user-attachments/assets/4b8e6e22-2722-46f3-9db0-455b3fb33d73)
