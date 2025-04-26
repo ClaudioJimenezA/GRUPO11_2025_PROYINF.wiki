@@ -12,6 +12,8 @@
 
 * [Modelo de dominio 2025-1](Modelo-de-dominio-2025-1)
 
+* [Proceso descrito por el cliente 2025-1](Proceso-descrito-por-el-cliente-2025-1)
+
 * [Escala de Story Points 2025‐1](Escala-de-Story-Points-2025‐1)
 
 * [HU con mayor prioridad Hito 2 2025-1](HU-con-mayor-prioridad-Hito-2-2025‐1)
