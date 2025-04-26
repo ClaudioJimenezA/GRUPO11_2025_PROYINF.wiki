@@ -4,7 +4,7 @@
 * [Entrega Hito 2 2025-1](Entrega-Hito-2-2025‐1)
 
 ## Elementos trabajados durante 2025-1:
-* [Requisitos proyecto Ingeniería de Software 2025-1](Requisitos-Proyecto-Ingenieria-de-software-2025-1)
+* [Requisitos proyecto Ingeniería de Software 2025-1](Requisitos-Proyecto-Ingenieria-de-software-20251)
 
 * [Objetivos y criterios de éxito 2025‐1](Objetivos-y-criterios-de-éxito-2025-1)
 
