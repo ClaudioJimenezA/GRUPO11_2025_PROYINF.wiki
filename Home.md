@@ -8,13 +8,13 @@
 
 * [Objetivos y criterios de éxito 2025‐1](Objetivos-y-criterios-de-éxito-2025-1)
 
-* [Actores relevantes y Diagrama de contexto 2025‐1](Actores-relevantes-y-Diagrama-de-contexto-202501)
+* [Actores relevantes y Diagrama de contexto 2025‐1](Actores-relevantes-y-Diagrama-de-contexto-2025-1)
 
-* [Modelo de dominio 2025-1](Modelo-de-dominio-202501)
+* [Modelo de dominio 2025-1](Modelo-de-dominio-2025-1)
 
-* [Escala de Story Points 2025‐1](Escala-de-Story-Points-202501)
+* [Escala de Story Points 2025‐1](Escala-de-Story-Points-2025-1)
 
-* [HU con mayor prioridad Hito 2 2025-1](HU-con-mayor-prioridad-Hito-2-202501)
+* [HU con mayor prioridad Hito 2 2025-1](HU-con-mayor-prioridad-Hito-2-2025-1)
 
 * [Como correr el código del proyecto 2025-1](Como-correr-el-codigo-del-proyecto-202501)
 
