@@ -2,10 +2,15 @@
 
 En esta sección dejamos consolidado todo el trabajo realizado para la entrega del **Hito 2** del proyecto. Cada uno de los apartados pedidos se ha trabajado en la Wiki, y aquí agrupamos los accesos directos a cada uno para su fácil revisión.
 
----
+--- 
 
 ## Actualización de Objetivos y Criterios de Éxito
 - **Nuevos objetivos y criterios de éxito identificados**: [Ver entrada](Objetivos-y-criterios-de-éxito-2025‐1)
+
+---
+
+## Proceso actualizado descrito por el cliente
+- **Proceso descrito por el cliente**: [Ver entrada](Proceso-descrito-por-el-cliente-2025-1)
 
 ---
 
