@@ -33,7 +33,7 @@ Cada historia de usuario tiene su clasificacion como *tag* y la justificación d
 
 ## Desarrollo de Código y HU Seleccionada
 - **Justificación de la HU de mayor prioridad**: [Ver entrada](HU-con-mayor-prioridad-Hito-2-2025‐1)
-- **Código desarrollado**: [Ver entrada](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF)
+- **Código desarrollado**: [Ver entrada](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/releases/tag/publicado)
 
 ---
 
