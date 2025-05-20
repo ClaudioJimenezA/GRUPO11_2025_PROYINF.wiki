@@ -8,7 +8,7 @@ Endpoint | GET /editor/boletin/{id}/preview/
 Método HTTP | GET
 Input | ID de boletín válido (creado en setUpClass)
 Salida esperada | HTTP 200
-Contexto | - Boletín creado previamente en setUpClass<p>- Se puede visualizar boletín
+Contexto | - Boletín creado previamente en setUpClass<br>- Se puede visualizar boletín
 Tipo de prueba | Positiva
 
 ## Test 2: Verifica el manejo de error al solicitar previsualización de boletín no existente
@@ -18,7 +18,7 @@ Endpoint | GET /editor/boletin/{id}/preview/
 Método HTTP | GET
 Input | ID de boletín inválido ()
 Salida esperada | HTTP 404
-Contexto | - No existe boletín con ID ()<p>- No se puede visualizar boletín inexistente
+Contexto | - No existe boletín con ID ()<br>- No se puede visualizar boletín inexistente
 Tipo de prueba | Negativa (prueba de error)
 
 <hr>
