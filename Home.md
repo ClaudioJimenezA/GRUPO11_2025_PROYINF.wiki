@@ -2,6 +2,7 @@
 
 ## Entrega Hitos:
 * [Entrega Hito 2 2025-1](Entrega-Hito-2-2025‐1)
+
 * [Entrega Hito 3 2025-1](Entrega-Hito-3-2025‐1)
 
 ## Elementos trabajados durante 2025-1:
