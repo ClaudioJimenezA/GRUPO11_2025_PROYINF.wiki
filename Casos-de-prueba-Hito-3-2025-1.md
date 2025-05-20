@@ -7,7 +7,8 @@ Campo | Valor
 Endpoint | GET /editor/boletin/{id}/preview/
 Método HTTP | GET
 Input | ID de boletín válido (creado en setUpClass)
-Salida esperada | HTTP 200
+Output definido para test | HTTP 200
+Output real | HTTP 200
 Contexto | - Boletín creado previamente en setUpClass<br>- Se puede visualizar boletín
 Tipo de prueba | Positiva
 
@@ -17,7 +18,8 @@ Campo | Valor
 Endpoint | GET /editor/boletin/{id}/preview/
 Método HTTP | GET
 Input | ID de boletín inválido ()
-Salida esperada | HTTP 404
+Output definido para test | HTTP 200
+Output real | HTTP 404
 Contexto | - No existe boletín con ID ()<br>- No se puede visualizar boletín inexistente
 Tipo de prueba | Negativa (prueba de error)
 
@@ -32,7 +34,8 @@ Campo | Valor
 Endpoint | 
 Método HTTP | 
 Input | 
-Salida esperada | 
+Output definido para test | 
+Output real |
 Contexto | 
 Tipo de prueba | 
 
@@ -42,6 +45,7 @@ Campo | Valor
 Endpoint | 
 Método HTTP |
 Input | 
-Salida esperada | 
+Output definido para test |
+Output real | 
 Contexto | 
 Tipo de prueba | 
