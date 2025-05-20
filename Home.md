@@ -2,6 +2,7 @@
 
 ## Entrega Hitos:
 * [Entrega Hito 2 2025-1](Entrega-Hito-2-2025‐1)
+* [Entrega Hito 3 2025-1](Entrega-Hito-3-2025‐1)
 
 ## Elementos trabajados durante 2025-1:
 * [Requisitos proyecto Ingeniería de Software 2025-1](Requisitos-Proyecto-Ingenieria-de-software-202501)
@@ -17,6 +18,8 @@
 * [Escala de Story Points 2025‐1](Escala-de-Story-Points-2025‐1)
 
 * [HU con mayor prioridad Hito 2 2025-1](HU-con-mayor-prioridad-Hito-2-2025‐1)
+
+* [Casos de prueba Hito 3 2025-1](Casos-de-prueba-Hito-3-2025-1)
 
 * [Como correr el código del proyecto 2025-1](Como-correr-el-codigo-del-proyecto-2025‐1)
 
