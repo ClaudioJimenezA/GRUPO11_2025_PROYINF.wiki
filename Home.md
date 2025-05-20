@@ -22,6 +22,8 @@
 
 * [Casos de prueba Hito 3 2025-1](Casos-de-prueba-Hito-3-2025-1)
 
+* [Registro de trabajo realizado Hito 3 2025-1](Registro-de-trabajo-realizado-Hito-3-2025-1)
+
 * [Como correr el código del proyecto 2025-1](Como-correr-el-codigo-del-proyecto-2025‐1)
 
 ## Elementos trabajados durante 2024-2:
