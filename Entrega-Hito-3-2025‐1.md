@@ -3,7 +3,7 @@
 En esta sección dejamos consolidado todo el trabajo realizado para la entrega del **Hito 3** del proyecto. Cada uno de los apartados pedidos se ha trabajado en la Wiki, y aquí agrupamos los accesos directos a cada uno para su fácil revisión.
 ## Sobre las HUs trabajadas
 
-En esta entrega trabajamos en las HUs 3.1, 3.2 y 5 concretamente en los siguientes criterios:
+En esta entrega trabajamos en las HUs 3.1, 3.2 y 5.1 concretamente en los siguientes criterios:
 
 * criterio de aceptaciòn Nº1 de la HU 3.1: CA1: Selección de plantillas personalizables
 * criterio de aceptación Nº3 de la HU 3.2: Previsualización del boletin.
