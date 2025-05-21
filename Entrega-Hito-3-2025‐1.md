@@ -6,8 +6,8 @@ En esta sección dejamos consolidado todo el trabajo realizado para la entrega d
 En esta entrega trabajamos en las HUs 3.1, 3.2 y 5 concretamente en los siguientes criterios:
 
 * criterio de aceptaciòn Nº1 de la HU 3.1: CA1: Selección de plantillas personalizables
-* aaaaaa
-* ssss
+* criterio de aceptación Nº3 de la HU 3.2: Previsualización del boletin.
+* HU º5
 
 ---
 
