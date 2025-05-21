@@ -22,7 +22,7 @@
 
 * [Casos de prueba Hito 3 2025-1](Casos-de-prueba-Hito-3-2025-1)
 
-* [Resultados de los casos de pruebas](Resultados-casos-de-prueba-Hito-3-2025-1)
+* [Resultados de los casos de pruebas Hito 3 2025-1](Resultados-casos-de-prueba-Hito-3-2025-1)
 
 * [Registro de trabajo realizado 2025-1](Registro-de-trabajo-realizado-2025-1)
 
