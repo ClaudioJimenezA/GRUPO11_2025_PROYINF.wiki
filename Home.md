@@ -22,6 +22,8 @@
 
 * [Casos de prueba Hito 3 2025-1](Casos-de-prueba-Hito-3-2025-1)
 
+* [Resultados de los casos de pruebas](Resultados-casos-de-prueba-Hito-3-2025-1)
+
 * [Registro de trabajo realizado 2025-1](Registro-de-trabajo-realizado-2025-1)
 
 * [Como correr el código del proyecto 2025-1](Como-correr-el-codigo-del-proyecto-2025‐1)
