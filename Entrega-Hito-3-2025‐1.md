@@ -29,7 +29,7 @@ presionando Insert en la barra de tareas, luego Insert templates y ahí se abre 
 
 ## Como ejecutar los tests
 
-- En la carpeta tests hay dos archivos, tests1.py y tests2.py , que se corren con el comando 'python3 manage.py test tests.tests1' y 'python3 manage.py test tests.tests2' respectivamente estando en la carpeta 'codigo_proyecto',para que funcione tests2.py tiene que tener un usuario lector y uno editor ya creados para que funcione además de rellenar los campos como correspondan en el tests2.py.
+- En la carpeta tests hay dos archivos, tests1.py y tests2.py , que se corren con el comando 'python3 manage.py test tests.tests1' y 'python3 manage.py test tests.tests2' respectivamente estando en la carpeta 'codigo_proyecto',para que funcione tests2.py tiene que tener un usuario lector y uno editor ya creados para que funcione además de rellenar los campos de CONFIGURACIÓN GENERAL dentro de tests2.py como correspondan segun los usuarios creados.
 
 - **Código desarrollado**: [Ver entrada](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/tree/main/codigo_proyecto/tests)
 
