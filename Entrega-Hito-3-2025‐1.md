@@ -31,7 +31,7 @@ presionando Insert en la barra de tareas, luego Insert templates y ahi se abre u
 
 - En la carpeta test hay dos tests1.py y tests2.py , que se corren con el comando 'python3 manage.py test tests.tests1' y 'python3 manage.py test tests.tests2' respectivamente estando en la carpeta 'codigo_proyecto', y para que funcione tests2.py tiene que tener un usuario lector y uno editor para que funcione ademas de rellenar los campos como corresponda en el tests2.py.
 
-- **Código desarrollado**: [Ver entrada](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/releases/tag/publicado)
+- **Código desarrollado**: [Ver entrada](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/tree/main/codigo_proyecto/tests)
 
 <hr>
 
