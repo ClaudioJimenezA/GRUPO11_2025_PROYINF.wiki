@@ -19,7 +19,7 @@ En esta entrega trabajamos en las HUs 3.1, 3.2 y 5 concretamente en los siguient
 
 ## Como ejecutar los tests
 ---
-
+En la carpeta test hay dos tests1.py y tests2.py , que se corren con el comando 'python3 manage.py test test.tests1' y 'python3 manage.py test test.tests2' respectivamente estando en la carpeta 'codigo_proyecto', y para que funcione tests2.py tiene que tener un usuario lector y uno editor para que funcione ademas de rellenar los campos como corresponda en el tests2.py.
 ---
 
 ---
