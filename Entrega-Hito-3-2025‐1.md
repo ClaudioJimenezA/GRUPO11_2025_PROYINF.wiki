@@ -13,6 +13,11 @@ En esta entrega trabajamos en las HUs 3.1, 3.2 y 5 concretamente en los siguient
 
 ## Donde esta lo trabajado en esta entrega y como se usa
 
+- **Cambios H3.1 y HU 3.2:** estos se encuentran en la aplicacion de editor, al darle a crear nuevo boletin o editar, te lleva al editor visual de boletines ahi se encuentra los criterios trabajados de esta historias.
+Para la previsualizacion(CA3) es un boton que se encuentra dentro del editor visual y que te muestra el estado en el que esta el boletin en el que estas trabajando actualmente. Para las plantillas(templates) en la lista de boletines, que es lo que aparece al abrir la app editor,aparece la opcion de usar como base. Tambien dentro del editor visual,que es lo que se abre al darle a editar en la lista de boletines borradores, puedes marcar como es plantilla y luego guardar para generar nuevas plantillas y por ultimo para usar plantillas ya definidas, aparte del metodo de usar como base que aparece al principio, tambien se puede hacer dentro del mismo editor
+presionando Insert en la barra de tareas, luego Insert templates y ahi se abre una ventana con una barra donde se puede seleccionar las plantillas disponibles. Por ultimo, al guardar un boletin recien creado o al abrir un boletin viejo no publicado, si le das a guardar te aparece un boton para publicar, que al presionarlo guarda el contenido del boletin como PDF en la aplicacion Gestor PDFs.
+ 
+
 - **Cómo ver distintas vistas según el rol**: Para acceder a las diferentes vistas según el rol, se pueden utilizar los usuarios de prueba *admin1*, *lector1* y *editor1*, con contraseñas *admin1*, *lector1* y *editor1*, respectivamente. También es posible registrarse como nuevo usuario a través del login, siguiendo el formulario que ahí se encuentra.
 
 <hr>
