@@ -11,7 +11,9 @@ En esta entrega trabajamos en las HUs 3.1, 3.2 y 5 concretamente en los siguient
 
 ## Donde esta lo trabajado en esta entrega y como se usa
 ---
-aaaa
+
+- **Cómo ver distintas vistas según el rol**: Para acceder a las diferentes vistas según el rol, se pueden utilizar los usuarios de prueba *admin1*, *lector1* y *editor1*, con contraseñas *admin1*, *lector1* y *editor1*, respectivamente. También es posible registrarse como nuevo usuario a través del login, siguiendo el formulario que ahí se encuentra.
+
 
 ---
 
