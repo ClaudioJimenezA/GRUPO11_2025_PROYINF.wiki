@@ -24,7 +24,7 @@ presionando Insert en la barra de tareas, luego Insert templates y ahi se abre u
 
 ## Casos de prueba
 - Descripciones y detalles de cada caso de prueba utilizado para probar las funcionalidades del sistema: [Ver entrada](Casos-de-prueba-Hito-3-2025-1)
-- Capturas de pantallas de los resultados obtenidos al ejecutar cada test: [Ver entrada](Resultados-casos-de-prueba-Hito-3-2025-1)
+- Capturas de pantallas de los resultados obtenidos al ejecutar cada test: [Ver entrada](resultados_tests_3-4-5-6-7-8.png)
 <hr>
 
 ## Como ejecutar los tests
