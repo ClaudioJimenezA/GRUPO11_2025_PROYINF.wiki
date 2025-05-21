@@ -1,25 +1,25 @@
 # Test para HU 3.1
-Para testear esta historia de usuario se seleccionó el endpoint funcional **/editor/boletin/{id}/preview/**, en donde cada caso pertenece a distintas clases de equivalencia.
+Para testear esta historia de usuario, se seleccionó el endpoint funcional **agregar endpoint**, en donde cada caso pertenece a distintas clases de equivalencia.
 
-## Test 1: Verifica que se pueda previsualizar un boletín existente luego de haber sido creado/editado desde el editor.
+## Test 1: Agregar descripción del test 1
 Campo | Valor
 -- | --
-Endpoint | GET /editor/boletin/{id}/preview/
-Método HTTP | GET
-Input | ID de boletín válido (creado en setUpClass)
-Output esperado | HTTP 200
-Contexto | - Boletín creado previamente en setUpClass<br>- Se puede visualizar boletín
-Tipo de prueba | Positiva
+Endpoint | 
+Método HTTP | 
+Input | 
+Output esperado |
+Contexto | 
+Tipo de prueba | 
 
-## Test 2: Verifica el manejo de error al solicitar previsualización de boletín no existente
+## Test 2: Agregar descripción del test 2
 Campo | Valor
 -- | --
-Endpoint | GET /editor/boletin/{id}/preview/
-Método HTTP | GET
-Input | ID de boletín inválido ()
-Output esperado | HTTP 404
-Contexto | - No existe boletín con ID ()<br>- No se puede visualizar boletín inexistente
-Tipo de prueba | Negativa (prueba de error)
+Endpoint | 
+Método HTTP |
+Input | 
+Output esperado | 
+Contexto | 
+Tipo de prueba | 
 
 <hr>
 
