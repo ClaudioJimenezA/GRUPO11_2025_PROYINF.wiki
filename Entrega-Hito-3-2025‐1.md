@@ -7,7 +7,7 @@ En esta entrega trabajamos en las HUs 3.1, 3.2 y 5 concretamente en los siguient
 
 * criterio de aceptaciòn Nº1 de la HU 3.1: CA1: Selección de plantillas personalizables
 * criterio de aceptación Nº3 de la HU 3.2: Previsualización del boletin.
-* criterio de aceptación Nº1 de la HU º5: Asignación de roles y permisos.
+* criterio de aceptación Nº1 de la HU 5.1: Asignación de roles y permisos de usuarios.
 
 <hr>
 
