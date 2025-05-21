@@ -8,3 +8,4 @@ Benjamín Olguín| 18-05-2025 | HU 5 |-Conectar base de datos supabase | 2.5 hrs
 Benjamín Olguín| 19-05-2025 | HU 5 |-Crear login y separar vistar por clase de usuario | 5 hrs | Hito 3
 Andrés Jablonca| 19-05-2025 | HU 3.1 |- Selección de endpoints y definición de casos de prueba | 2.5 hrs | Hito 3
 Andrés Jablonca| 20-05-2025 | HU 3.1 |- Últimos ajustes a casos de prueba <br>- Registro de resultados al testear casos de prueba<br>- Agregar entradas a la wiki asociadas al hito 3  | X hrs | Hito 3
+Claudio Jimenez|20-05-2025| HU 3.1 y HU 3.2|aaaaaaaaaaaa| x hrs | Hito 3
