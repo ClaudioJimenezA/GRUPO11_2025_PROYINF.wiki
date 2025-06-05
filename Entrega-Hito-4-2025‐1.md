@@ -5,5 +5,5 @@ En base al trabajo realizado hasta el hito N°3, logramos identificar los siguie
 * aaaa
 ## Impacto en los atributos de calidad
 
-## Impacto en la arquitectura
+## Impacto en las decisiones en la arquitectura
 
