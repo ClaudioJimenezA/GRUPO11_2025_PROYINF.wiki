@@ -7,9 +7,9 @@ Para que varios integrantes del equipo puedan contribuir sin generar conflictos 
 Para que se mejore la comprensión del boletín y se facilite su publicación en diferentes contextos.
 Esos son los principales concerns de nuestro cliente que identificamos en base a las historias de usuarios que trabajamos en nuestro proyecto.
 ## Impacto en los atributos de calidad
-* rendimiento (perfomance)
-* que tan facil es de testear testeable (testeability)
-* mantenabilidad: la mantenibilidad se ve afectada por el corcern de adaptar el contenido a distintos idiomas, ya que si no tenemos una forma de manejar la traducción de forma automatica, que es nuestro caso actualmente, implicaria que para idioma que soporte de nuestra aplicación tendremos que hacer cambios cada que le hagamos mantenimiento, lo que también afecta la escalabilidad de nuestro proyecto si es que queremos seguir incorporaron soporte a más idiomas.
+* rendimiento (perfomance): este atributo se ve afectado por el concern N°1, ya que como no sabemos si es posible tener a mas de un colaborador a la vez ni hasta cuantos colaboradores van a trabajar en simultaneo en nuestra aplicación, el rendimiento de esta se podría ver afectado si es que hay muchas personas conectadas al mismo tiempo.
+* usabilidad: este atributo se ve afectado por el corcern N°2, ya que al querer tener un editor visual dentro de la aplicación, tuvimos que buscar aquellos que fueran compatibles con nuestro framework, tal fue el caso de tinymce, que fue el framework mas accesible y que nos permitió implementar las funcionalidades solicitadas por el cliente, pero algunas funciones estan restringidas a versiones premium, por lo que si bien hemos podido superar estas deficiencias, la interfaz no sea la más sencilla y/o intuitiva de operar, por lo que la usabilidad se ven afectada por esta decisión de diseño.
+* mantenabilidad: la mantenibilidad se ve afectada por el corcern de adaptar el contenido a distintos idiomas, ya que si no tenemos una forma de manejar la traducción de forma automática, que es nuestro caso actualmente, implicaría que para idioma que soporte de nuestra aplicación tendremos que hacer cambios cada que le hagamos mantenimiento, lo que también afecta la escalabilidad de nuestro proyecto si es que queremos seguir incorporaron soporte a más idiomas.
 
 ## Impacto en las decisiones en la arquitectura
 
