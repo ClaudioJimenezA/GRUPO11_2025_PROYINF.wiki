@@ -13,6 +13,10 @@ Esos son los principales _concerns_ de nuestro cliente que identificamos en base
 
 ## Impacto en las decisiones en la arquitectura
 El estilo de arquitectura que mejor define nuestro proyecto es la arquitectura de microservicios, ya que cada componente de esta son pequeños servicios desplegados en forma independiente. Nuestra arquitectura tambien se puede ver afectada por nuestros concerns sobretodo por el rendimiento, ya que al desplegar estos servicios, dependiendo de como se gestionen los recursos de software y como funcione nuestro código si es que varios usuarios trabajan en simultaneo existe la posibilidad de que el rendimiento se vea afectado, otro factor es la usabilidad, ya que si bien es más comodo tener las funciones separadas en distintas partes, dependiendo del flujo de trabajo de nuestro cliente, puede que acceder a ciertas partes tome más clicks de los necesarios para llegar a todos los servicios que se quieren usar dentro de un dia, por lo que puede que esto afecte en la comodidad a la hora de usar nuestra aplicación.
-## Como nuestra aplicación aborda los _concerns_
+## Como nuestra aplicación y nuestras decisiones de diseño abordan los _concerns_
+Vamos a analizar para cada _concern_ de forma independiente:
+* _concern_ N°1: Este concern no lo abordamos completamente, ya que por un lado tenemos nuestro editor visual implementado y un sistema para manejar borradores de boletines que nos podría ayudar a evitar la perdida de información, pero no hemos testeado la que do o más usuarios editen en simultaneo. Los cambios que podríamos hacer por la parte de evitar la perdida de información es implementar un sistema que permita volver a una versión anterior al boletín antes de que se perdiera la información, como un respaldo y por el lado de la edición en simultaneo ver si existen medios para testear esto y si no tendríamos que dejar este concern incompleto.
+* _concern_ N°2:
+* _concern_ N°3:
 
 ## _trade-offs_ necesarios de nuestra solución y potenciales riesgos asociados.
