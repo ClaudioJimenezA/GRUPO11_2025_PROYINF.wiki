@@ -14,29 +14,52 @@ Para que se mejore la comprensión del boletín y se facilite su publicación en
 ## Impacto en las decisiones en la arquitectura
 El estilo de arquitectura que mejor define nuestro proyecto es la arquitectura de microservicios, ya que cada componente de esta son pequeños servicios desplegados en forma independiente. Nuestra arquitectura tambien se puede ver afectada por nuestros concerns sobretodo por el rendimiento, ya que al desplegar estos servicios, dependiendo de como se gestionen los recursos de software y como funcione nuestro código si es que varios usuarios trabajan en simultaneo existe la posibilidad de que el rendimiento se vea afectado, otro factor es la usabilidad, ya que si bien es más comodo tener las funciones separadas en distintas partes, dependiendo del flujo de trabajo de nuestro cliente, puede que acceder a ciertas partes tome más clicks de los necesarios para llegar a todos los servicios que se quieren usar dentro de un dia, por lo que puede que esto afecte en la comodidad a la hora de usar nuestra aplicación.
 ## Como nuestra aplicación y nuestras decisiones de diseño abordan los _concerns_
+
 Vamos a analizar para cada _concern_ de forma independiente:
-* **_concern_ N°1:** Este concern no lo abordamos completamente, ya que por un lado tenemos nuestro editor visual implementado y un sistema para manejar borradores de boletines que nos podría ayudar a evitar la perdida de información, pero no hemos testeado la que dos o más usuarios editen en simultaneo. Los cambios que podríamos hacer por la parte de evitar la perdida de información es implementar un sistema que permita volver a una versión anterior al boletín antes de que se perdiera la información, como un respaldo y por el lado de la edición en simultaneo ver si existen medios para testear esto y si no tendríamos que dejar este concern incompleto.
+### Concern N°1: Edición simultánea controlada
+- **Descripción:** Actualmente tenemos un sistema de borradores, pero no hemos testeado la edición concurrente.
+- **Cambios propuestos:**
+  - Añadir un modelo `Version` que guarde snapshots cada X cambios o cada cierto tiempo.
+  - Crear una API:
+    - `GET /api/boletin/<id>/versiones/` para listar versiones.
+    - `POST /api/boletin/<id>/revertir/` con `{ version_number }` para restaurar.
+  - Incorporar control de conflictos:
+    - Campo `version_number` en el modelo `Boletin`.
+    - Comprobación antes de guardar para detectar divergencias.
+  - UI “Historial”:
+    - Desplegable con las versiones.
+    - Botón **Restaurar** (visible solo para administradores).
+  - Almacenar versiones en un servicio externo para respaldo.
 
-** Cambios:
-* Añadir un modelo 'Version' que guarde las versiones de cada X cambios o cada cierto tiempo.
-* Usar una API para listar y restaurar versiones.
-* Incorporar un control de conflictos, por ejemplo un campo que sea _version-number_ en el boletin y comprobacion al guardar
-* Mostrar en la interfaz de usuario un menu desplegable "Historial" con un boton de restaurar que llame a la API, donde solo un admin podria hacerlo.
-* Guardar estas versiones de manera remota, para su respaldo y no de manera local.
+---
 
-* **_concern_ N°2:** Este concern si lo hemos abordado en nuestras historias de usuario y en el código trabajado. Lo que podriamos mejorar es la usabilidad, buscando que pasos en la elaboración de boletines se pueden simplificar en nuestro editor, como por ejemplo, elegir dentro una lista de plantillas siempre que se cree un nuevo boletín en vez de tener la opción en dos vistas.
+### Concern N°2: Interfaz visual de plantillas
+- **Descripción:** Ya contamos con un editor WYSIWYG, pero el flujo de plantillas puede mejorar.
+- **Cambios propuestos:**
+  - En el modelo `Boletin`, añadir campo `plantilla` (FK a `Plantilla`).
+  - En `agregar_boletin.html`:
+    - Mostrar un `<select>` de plantillas **antes** de arrancar el editor.
+  - En el formulario de creación:
+    - Mover `plantilla` al inicio y hacerlo obligatorio.
+  - Control por rol:
+    - Envolver botones avanzados en `{% if request.session.supabase_class != 'lector' %}`.
+  - Toolbar dinámica:
+    - Definir en configuración qué botones ve cada rol.
 
-** Cambios:
-* Al momento de crear un boletín se tendría que elegir primero una plantilla para luego escribir sobre ella, haciendo el uso de esta, así nos ahorramos el adaptar lo ya escríto a una plantilla.
-* Agregar botónes predeterminados para su despliegue según el rol del usuario, mostrandose automóticamente según la configuración.
+---
 
-
-* **_concern_ N°3:** Este concern esta incompleto porque falta la parte de la traducción, por lo que un posible cambio seria implementar este elemento que falta.
-
-** Cambios:
-* Se podría agregar el uso de django.utils.translation para la implementación de traducciones manuales.
-* Agregar {% trans "Texto" %} a los templates que queramos traducir.
-* Agregar botónes en el header de los templates para la traducción al idioma elegido.
+### Concern N°3: Traducción automática
+- **Descripción:** Falta la capa de traducción automática de los boletines y la UI.
+- **Cambios propuestos:**
+  - Modelo `BoletinTranslation`:
+    - Campos: `boletin` (FK), `language_code`, `contenido_html`, `status`.
+  - Tarea asíncrona (Celery):
+    - `translate_boletin(boletin_id, lang)` llama a un API externo y guarda traducción.
+  - Señal `post_save` de `Boletin` que dispare la tarea para cada idioma.
+  - Selector de idioma en `base.html`:
+    - `<select name="language">` que haga POST a `{% url 'set_language' %}`.
+  - Fallback:
+    - Si `status == 'pending'`, mostrar “Traducción en curso” y servir original.
 
 ## _trade-offs_ necesarios de nuestra solución y potenciales riesgos asociados.
 
