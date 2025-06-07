@@ -42,9 +42,6 @@ Vamos a analizar para cada _concern_ de forma independiente:
     - Mostrar un `<select>` de plantillas **antes** de arrancar el editor.
   - En el formulario de creación:
     - Mover `plantilla` al inicio y hacerlo obligatorio.
-  - Control por rol:
-    - Envolver botones avanzados en `{% if request.session.supabase_class != 'lector' %}`.
-
 ---
 
 ### Concern N°3: Traducción automática
