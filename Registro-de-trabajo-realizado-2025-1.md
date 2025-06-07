@@ -12,5 +12,5 @@ Claudio Jimenez|20-05-2025| HU 3.1 y HU 3.2|-Agregar sistema de plantillas(templ
 Andrés Jablonca| 30-05-2025<br>31-05-2025|-|-Agregar diseños y estéticas a toda la página<br>-Mostrar opciones según el tipo de usuario logeado|6 hrs|-
 Todos|4-06-2025|-|-Discusiones e ideas para trabajar durante el hito 4|2 hrs| Hito 4 |
 Isaias Carte| 6-06-2025<br>6-06-2025|-|-Creación de como lo implementado solventa los concerns + posibles cambios<br>-Tradeoffs + riesgos asociados|2.5 hrs|Hito 4
-Isaias Carte| 2-06-2025<br>2-06-2025|-|-Desplegación de botones según rol de usuario <br> Redireccionamiento correcto luego de eliminar un boletín|2.5 hrs|-
+Isaias Carte| 2-06-2025<br>2-06-2025|-|-Desplegación de botones según rol de usuario <br> -Redireccionamiento correcto luego de eliminar un boletín|2.5 hrs|-
 
