@@ -65,6 +65,6 @@ Algunos _trade-offs_ claves para atender estos _concerns_:
 * **_trade-off3_ N°3** Arquitecturas de microservicios: El tener una arquitectura de microservicios independientes facilita el escalado puntual de cada módulo, como lo pueden ser la edición, búsqueda y exportación, pero complica el despliegue, latencia interna y monitoreo del software.
 <hr>
 
-##Actualización del trabajo realizado durante el hito:
+## # Actualización del trabajo realizado durante el hito:
 
 * [Registros del trabajo realizado](Registro-de-trabajo-realizado-2025-1)
