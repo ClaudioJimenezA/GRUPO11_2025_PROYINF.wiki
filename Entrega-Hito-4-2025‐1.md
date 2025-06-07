@@ -63,4 +63,7 @@ Algunos _trade-offs_ claves para atender estos _concerns_:
 * **_trade-off_ N°2** Soporte multilenguaje: La implementación de soporte multilenguaje manual traería la traducción de toda la página, aumentando la usabilidad de este para más usuarios, pero su mantención sería laboriosa y poco óptima, ya que cada palabra sería traducida mano a mano, lo que aumentaría trabajo para futuros avances. Ahora, hablando de un soporte multilenguaje automático, sería un buen avance para la usabilidad de clientes, pero esto traería una dependencia de un tercero y el resultado puede requerir revisión.
 
 * **_trade-off3_ N°3** Arquitecturas de microservicios: El tener una arquitectura de microservicios independientes facilita el escalado puntual de cada módulo, como lo pueden ser la edición, búsqueda y exportación, pero complica el despliegue, latencia interna y monitoreo del software.
+<hr>
+## Actualización del trabajo realizado durante el hito:
 
+* [Registros del trabajo realizado](Registro-de-trabajo-realizado-2025-1)
