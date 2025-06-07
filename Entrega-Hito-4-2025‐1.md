@@ -44,8 +44,6 @@ Vamos a analizar para cada _concern_ de forma independiente:
     - Mover `plantilla` al inicio y hacerlo obligatorio.
   - Control por rol:
     - Envolver botones avanzados en `{% if request.session.supabase_class != 'lector' %}`.
-  - Toolbar dinámica:
-    - Definir en configuración qué botones ve cada rol.
 
 ---
 
