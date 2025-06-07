@@ -20,23 +20,23 @@ Vamos a analizar para cada _concern_ de forma independiente:
 - **Descripción:** Actualmente tenemos un sistema de borradores, pero no hemos testeado la edición concurrente.
 - **Cambios propuestos:**
   - Añadir un modelo `Version` que guarde snapshots cada X cambios o cada cierto tiempo.
-  - Crear una API:
+  - Usar una API:
     - `GET /api/boletin/<id>/versiones/` para listar versiones.
     - `POST /api/boletin/<id>/revertir/` con `{ version_number }` para restaurar.
-  - Incorporar control de conflictos:
+  - Agregar control de conflictos:
     - Campo `version_number` en el modelo `Boletin`.
     - Comprobación antes de guardar para detectar divergencias.
-  - UI “Historial”:
+  - Interfaz de usuario llamado “Historial”:
     - Desplegable con las versiones.
-    - Botón **Restaurar** (visible solo para administradores).
+    - Botón **Restaurar**, el cual solo será visible solo para administradores.
   - Almacenar versiones en un servicio externo para respaldo.
 
 ---
 
 ### Concern N°2: Interfaz visual de plantillas
-- **Descripción:** Ya contamos con un editor WYSIWYG, pero el flujo de plantillas puede mejorar.
+- **Descripción:** Ya contamos con un editor WYSIWYG, pero el flujo de plantillas puede ser mejorado.
 - **Cambios propuestos:**
-  - En el modelo `Boletin`, añadir campo `plantilla` (FK a `Plantilla`).
+  - En el modelo `Boletin`, añadir campo `plantilla`.
   - En `agregar_boletin.html`:
     - Mostrar un `<select>` de plantillas **antes** de arrancar el editor.
   - En el formulario de creación:
@@ -49,17 +49,15 @@ Vamos a analizar para cada _concern_ de forma independiente:
 ---
 
 ### Concern N°3: Traducción automática
-- **Descripción:** Falta la capa de traducción automática de los boletines y la UI.
+- **Descripción:** Falta la capa de traducción automática de los boletines y en la interfaz.
 - **Cambios propuestos:**
   - Modelo `BoletinTranslation`:
-    - Campos: `boletin` (FK), `language_code`, `contenido_html`, `status`.
-  - Tarea asíncrona (Celery):
+    - Campos: `boletin` , `language_code`, `contenido_html`, `status`.
+  - Usar API:
     - `translate_boletin(boletin_id, lang)` llama a un API externo y guarda traducción.
-  - Señal `post_save` de `Boletin` que dispare la tarea para cada idioma.
+  - Señal `post_save` de `Boletin` que cambie la tarea para cada idioma.
   - Selector de idioma en `base.html`:
-    - `<select name="language">` que haga POST a `{% url 'set_language' %}`.
-  - Fallback:
-    - Si `status == 'pending'`, mostrar “Traducción en curso” y servir original.
+    - En `<select name="language">` que hacer POST a `{% url 'set_language' %}`.
 
 ## _trade-offs_ necesarios de nuestra solución y potenciales riesgos asociados.
 
