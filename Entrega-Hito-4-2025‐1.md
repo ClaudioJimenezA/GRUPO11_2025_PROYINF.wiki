@@ -17,7 +17,7 @@ El estilo de arquitectura que mejor define nuestro proyecto es la arquitectura d
 Vamos a analizar para cada _concern_ de forma independiente:
 * **_concern_ N°1:** Este concern no lo abordamos completamente, ya que por un lado tenemos nuestro editor visual implementado y un sistema para manejar borradores de boletines que nos podría ayudar a evitar la perdida de información, pero no hemos testeado la que dos o más usuarios editen en simultaneo. Los cambios que podríamos hacer por la parte de evitar la perdida de información es implementar un sistema que permita volver a una versión anterior al boletín antes de que se perdiera la información, como un respaldo y por el lado de la edición en simultaneo ver si existen medios para testear esto y si no tendríamos que dejar este concern incompleto.
 
-**Cambios:
+** Cambios:
 * Añadir un modelo 'Version' que guarde las versiones de cada X cambios o cada cierto tiempo.
 * Usar una API para listar y restaurar versiones.
 * Incorporar un control de conflictos, por ejemplo un campo que sea _version-number_ en el boletin y comprobacion al guardar
@@ -26,14 +26,14 @@ Vamos a analizar para cada _concern_ de forma independiente:
 
 * **_concern_ N°2:** Este concern si lo hemos abordado en nuestras historias de usuario y en el código trabajado. Lo que podriamos mejorar es la usabilidad, buscando que pasos en la elaboración de boletines se pueden simplificar en nuestro editor, como por ejemplo, elegir dentro una lista de plantillas siempre que se cree un nuevo boletín en vez de tener la opción en dos vistas.
 
-**Cambios:
+** Cambios:
 * Al momento de crear un boletín se tendría que elegir primero una plantilla para luego escribir sobre ella, haciendo el uso de esta, así nos ahorramos el adaptar lo ya escríto a una plantilla.
 * Agregar botónes predeterminados para su despliegue según el rol del usuario, mostrandose automóticamente según la configuración.
 
 
 * **_concern_ N°3:** Este concern esta incompleto porque falta la parte de la traducción, por lo que un posible cambio seria implementar este elemento que falta.
 
-**Cambios:
+** Cambios:
 * Se podría agregar el uso de django.utils.translation para la implementación de traducciones manuales.
 * Agregar {% trans "Texto" %} a los templates que queramos traducir.
 * Agregar botónes en el header de los templates para la traducción al idioma elegido.
