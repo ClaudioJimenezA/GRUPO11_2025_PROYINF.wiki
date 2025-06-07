@@ -13,7 +13,8 @@ Para que se mejore la comprensión del boletín y se facilite su publicación en
 
 ## Impacto en las decisiones en la arquitectura
 El estilo de arquitectura que mejor define nuestro proyecto es la arquitectura de microservicios, ya que cada componente de esta son pequeños servicios desplegados en forma independiente. Nuestra arquitectura tambien se puede ver afectada por nuestros concerns sobretodo por el rendimiento, ya que al desplegar estos servicios, dependiendo de como se gestionen los recursos de software y como funcione nuestro código si es que varios usuarios trabajan en simultaneo existe la posibilidad de que el rendimiento se vea afectado, otro factor es la usabilidad, ya que si bien es más comodo tener las funciones separadas en distintas partes, dependiendo del flujo de trabajo de nuestro cliente, puede que acceder a ciertas partes tome más clicks de los necesarios para llegar a todos los servicios que se quieren usar dentro de un dia, por lo que puede que esto afecte en la comodidad a la hora de usar nuestra aplicación.
-## Como nuestra aplicación y nuestras decisiones de diseño abordan los _concerns_
+
+## Como nuestro diseño abordan los _concerns_ + posibles cambios
 
 Vamos a analizar para cada _concern_ de forma independiente:
 ### Concern N°1: Edición simultánea controlada
@@ -60,7 +61,6 @@ Vamos a analizar para cada _concern_ de forma independiente:
     - En `<select name="language">` que hacer POST a `{% url 'set_language' %}`.
 
 ## _trade-offs_ necesarios de nuestra solución y potenciales riesgos asociados.
-
 Algunos _trade-offs_ claves para atender estos _concerns_:
 
 * **_trade-off_ N°1** Edición en tiempo real de colaboradores: El implementar esta función aumentaría la eficiencia de los colaboradores a la hora de editar o redactar boletines, lo que le daría un buen plus al proyecto, pero se corren riesgos de que si lo dejas solo con borradores y versiones manuales dos usuarios pueden sobreescribir el trabajo del otro, además, si se implementa bien, el sistema será más pesado y costoso de mantener.
