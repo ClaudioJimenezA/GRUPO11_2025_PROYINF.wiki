@@ -34,6 +34,8 @@
 
 * [Como correr el código del proyecto 2025-1](Como-correr-el-codigo-del-proyecto-2025‐1)
 
+* [Inspección de Código con Sonarqube 2025-1](Inspección-de-Código-con-Sonarqube)
+
 ## Elementos trabajados durante 2024-2:
 
 * [Notas proyecto Hito N°1 del semestre 2024-2](notas-proyecto-hito-N°1-(202402))
