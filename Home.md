@@ -6,6 +6,7 @@
 * [Entrega Hito 3 2025-1](Entrega-Hito-3-2025‐1)
 
 * [Entrega Hito 4 2025-1](Entrega-Hito-4-2025‐1)
+* [Entrega Hito 5 2025-1](Entrega-Hito-5-2025‐1)
 
 ## Registro del trabajo realizado 2025-1:
 
