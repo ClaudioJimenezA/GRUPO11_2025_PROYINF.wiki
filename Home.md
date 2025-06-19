@@ -36,7 +36,7 @@
 
 * [Inspección de Código con Sonarqube 2025-1](Inspección-de-Código-con-Sonarqube)
 
-* [Nueva escala Story Points](Nueva-escala-Story-Points)
+* [Nueva escala Story Points 2025-1](Nueva-escala-Story-Points)
 
 ## Elementos trabajados durante 2024-2:
 
