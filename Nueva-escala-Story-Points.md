@@ -18,12 +18,21 @@ Esta revisión refleja mejor el ritmo real y dificultad sobre HUs, sin que requi
 
 
 Cambios:
+- **HU1 – Notificaciones modificables para usuarios** se mantuvo en **8 SP**  
+  La complejidad de personalizar notificaciones y gestionar plantillas ya había sido correctamente anticipada.
 
-- **HU5 – Gestión de usuarios: 8 SP**  
-  Debido a la complejidad de manejar permisos, roles y validaciones de seguridad.
-- **HU3 – Generación de boletines - Visualizacion de datos e idiomas: 11 SP**  
-  *No aparece en Issues porque se dividió en:*  
-  - **HU3.1 – Visualización de datos: 5 SP**  
-    Debido a la integración de APIs para su visualización y su configuración. 
-  - **HU3.2 – Soporte multilenguaje: 5 SP**  
-    Debido a la implementación de traducción automática y gestión de las versiones.
+- **HU2 – Procesamiento de información** pasó de **5 SP** a **8 SP**  
+  Debido a la integración de múltiples transformaciones de datos y su procesamiento.
+
+- **HU3 – Visualización de datos e idiomas** se dividió en dos sub-HUs, cada una en **5 SP**:  
+  - **HU3.2 – Visualizacion de datos e idiomas**: 5 SP (debido a la configuración de librerías de gráficas y su carga de datos).
+  - **HU3.1 – Crear y personalizar contenido **: 5 SP (debido al pipeline de traducción automática y gestión de versiones).
+
+- **HU4 – Publicación y distribución** se mantuvo en **5 SP**  
+  El alcance y la complejidad coincidieron con la estimación original.
+- **HU5.1 – Asignación de roles y permisos de usuarios** pasó de **3 SP** a **5 SP**  
+  Debido al aumento de validaciones necesarias para gestionar roles dinámicos y permisos en varias vistas de la página.
+
+- **HU5.2 – Edición colaborativa con control de conflictos** pasó de **5 SP** a **11 SP**  
+  Debido a la complejidad de implementar bloqueo, con merges en tiempo real y sincronización de borradores entre usuarios sin generar errores.
+
