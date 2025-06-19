@@ -16,4 +16,4 @@ Isaias Carte| 2-06-2025<br>2-06-2025|-|-Desplegación de botones según rol de u
 Claudio Jiménez|6-06-2025|-|-Desarrollo parte escrita de entrega Nº4 en la wiki del Github|3 hrs| Hito 4 |-
 Todos|18-06-2025|-|-Discusiones e ideas para trabajar durante el hito 5|2 hrs| Hito 5 |
 Isaias Carte |18-06-2025|-|-Creación nueva escala Story Points y justificación <br> - Re-estimación HUs y justificación |1 hrs| Hito 5 |
-
+Andrés Jablonca|18-06-2025|-|-Avances en pruebas de carga con Jmeter|1 hrs|Hito 5|
