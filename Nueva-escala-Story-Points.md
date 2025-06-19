@@ -15,3 +15,15 @@ Nos dimos cuenta a lo largo del proyecto que algunas HUs estimadas en 5 SP y 3 S
 
 Por ello adoptamos la escala **1 – 3 – 5 – 8 – 11**
 Esta revisión refleja mejor el ritmo real y dificultad sobre HUs, sin que requieran dividirse.
+
+
+Cambios:
+
+- **HU5 – Gestión de usuarios: 8 SP**  
+  *Debido a la complejidad de manejar permisos, roles y validaciones de seguridad en un mismo flujo.*
+- **HU3 – Generación de boletines (datos + multilenguaje): 11 SP**  
+  *No aparece en Issues porque se dividió en:*  
+  - **HU3.1 – Visualización de datos: 5 SP**  
+    *Debido a la integración de librerías de gráficas y su configuración.*  
+  - **HU3.2 – Soporte multilenguaje: 5 SP**  
+    *Debido al pipeline de traducción automática y gestión de versiones lingüísticas.*
