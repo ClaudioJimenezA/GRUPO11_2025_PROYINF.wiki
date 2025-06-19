@@ -26,9 +26,9 @@ Cambios:
 
 - **HU3 – Visualización de datos e idiomas** se dividió en dos sub-HUs, cada una en **5 SP**:  
    - **HU3.1 – Crear y personalizar contenido** pasó a **5 SP**  
-     Debido a la integración del editor WYSIWYG con plantillas y la gestión de contenido HTML limpio.
+     Debido a la integración del editor WYSIWYG con plantillas y la gestión de contenido HTML.
    - **HU3.2 – Visualización de datos e idiomas** pasó a **5 SP**  
-     Debido a la configuración de librerías de gráficas y al pipeline de traducción automática.
+     Debido a la configuración de APIs de gráficas y la implementacion de traducción automática.
 
 
 - **HU4 – Publicación y distribución** se mantuvo en **5 SP**  
