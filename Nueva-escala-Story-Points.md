@@ -25,8 +25,11 @@ Cambios:
   Debido a la integración de múltiples transformaciones de datos y su procesamiento.
 
 - **HU3 – Visualización de datos e idiomas** se dividió en dos sub-HUs, cada una en **5 SP**:  
-  - **HU3.2 – Visualizacion de datos e idiomas**: 5 SP (debido a la configuración de librerías de gráficas y su carga de datos).
-  - **HU3.1 – Crear y personalizar contenido **: 5 SP (debido al pipeline de traducción automática y gestión de versiones).
+   - **HU3.1 – Crear y personalizar contenido** pasó a **5 SP**  
+     Debido a la integración del editor WYSIWYG con plantillas y la gestión de contenido HTML limpio.
+   - **HU3.2 – Visualización de datos e idiomas** pasó a **5 SP**  
+     Debido a la configuración de librerías de gráficas y al pipeline de traducción automática.
+
 
 - **HU4 – Publicación y distribución** se mantuvo en **5 SP**  
   El alcance y la complejidad coincidieron con la estimación original.
