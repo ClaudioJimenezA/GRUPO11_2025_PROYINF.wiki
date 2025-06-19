@@ -6,4 +6,4 @@
 
 8: Esfuerzo muy alto, muy complejo o con mucha incertidumbre. 
 
-11: Esfuerzo inviable, altamente complejo o mucha incertidumbre.
+11: Esfuerzo inviable, altamente complejo o mucha incertidumbre, debe dividirse.
