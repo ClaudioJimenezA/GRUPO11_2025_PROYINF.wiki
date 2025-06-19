@@ -20,10 +20,10 @@ Esta revisión refleja mejor el ritmo real y dificultad sobre HUs, sin que requi
 Cambios:
 
 - **HU5 – Gestión de usuarios: 8 SP**  
-  *Debido a la complejidad de manejar permisos, roles y validaciones de seguridad en un mismo flujo.*
-- **HU3 – Generación de boletines (datos + multilenguaje): 11 SP**  
+  Debido a la complejidad de manejar permisos, roles y validaciones de seguridad.
+- **HU3 – Generación de boletines - Visualizacion de datos e idiomas: 11 SP**  
   *No aparece en Issues porque se dividió en:*  
   - **HU3.1 – Visualización de datos: 5 SP**  
-    *Debido a la integración de librerías de gráficas y su configuración.*  
+    *Debido a la integración de APIs para su visualización y su configuración.*  
   - **HU3.2 – Soporte multilenguaje: 5 SP**  
-    *Debido al pipeline de traducción automática y gestión de versiones lingüísticas.*
+    *Debido a la implementación de traducción automática y gestión de las versiones.*
