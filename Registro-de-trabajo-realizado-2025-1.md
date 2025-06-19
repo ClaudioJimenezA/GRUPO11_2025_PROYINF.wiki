@@ -15,3 +15,5 @@ Isaias Carte| 6-06-2025<br>6-06-2025|-|-Creación de como lo implementado solven
 Isaias Carte| 2-06-2025<br>2-06-2025|-|-Desplegación de botones según rol de usuario <br> -Redireccionamiento correcto luego de eliminar un boletín|2.5 hrs|
 Claudio Jiménez|6-06-2025|-|-Desarrollo parte escrita de entrega Nº4 en la wiki del Github|3 hrs| Hito 4 |-
 Todos|18-06-2025|-|-Discusiones e ideas para trabajar durante el hito 5|2 hrs| Hito 5 |
+Isaias Carte |18-06-2025|-|-Creación nueva escala Story Points y justificación <br> - Re-estimación HUs y justificación |1 hrs| Hito 5 |
+
