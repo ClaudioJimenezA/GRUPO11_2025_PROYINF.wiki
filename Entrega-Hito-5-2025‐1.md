@@ -22,4 +22,4 @@ En esta sección se hizo uso de JMeter para simular pruebas de carga a nuestro s
 
 ## Actualización del trabajo realizado durante el hito:
 
-* [Ver registro](Registro-de-trabajo-realizado-2025-1)
+* [Ver registro de trabajo realizado](Registro-de-trabajo-realizado-2025-1)
