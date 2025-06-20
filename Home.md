@@ -31,13 +31,15 @@
 
 * [Resultados de los casos de pruebas Hito 3 2025-1](Resultados-casos-de-prueba-Hito-3-2025-1)
 
-* [Registro de trabajo realizado 2025-1](Registro-de-trabajo-realizado-2025-1)
-
-* [Como correr el código del proyecto 2025-1](Como-correr-el-codigo-del-proyecto-2025‐1)
+* [Nueva escala Story Points 2025-1](Nueva-escala-Story-Points)
 
 * [Inspección de Código con Sonarqube 2025-1](Inspección-de-Código-con-Sonarqube)
 
-* [Nueva escala Story Points 2025-1](Nueva-escala-Story-Points)
+* [Pruebas de carga con JMeter 2025-1](Pruebas-de-carga-jmeter)
+
+* [Registro de trabajo realizado 2025-1](Registro-de-trabajo-realizado-2025-1)
+
+* [Como correr el código del proyecto 2025-1](Como-correr-el-codigo-del-proyecto-2025‐1)
 
 ## Elementos trabajados durante 2024-2:
 
