@@ -1,6 +1,6 @@
 ## A continuación se muestra un registro del trabajo realizado desde en hito 3 en adelante, incluyendo detalles y horas dedicadas a cada tarea.
 
-Integrante | Fecha de registro | HU asociada | Descripción del trabajo realizado | Horas dedicadas | Hito asociado
+Integrante(s) | Fecha de registro | HU asociada | Descripción del trabajo realizado | Horas dedicadas | Hito asociado
 -- | -- | -- | -- | -- | --
 -Isaias Carte| 20-05-2025 | HU 5.1 |-Selección de endpoints y definición de casos de prueba | 2 hrs | Hito 3 |
 -Isaias Carte| 20-05-2025 | HU 5.1 |-Creacion de tests para la HU5.1 | 4 hrs| Hito 3 |
