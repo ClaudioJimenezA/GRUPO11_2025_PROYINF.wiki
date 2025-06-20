@@ -18,3 +18,4 @@ Todos|18-06-2025|-|-Discusiones e ideas para trabajar durante el hito 5|2 hrs| H
 Isaias Carte |18-06-2025|-|-Creación nueva escala Story Points y justificación <br> - Re-estimación HUs y justificación |1 hrs| Hito 5 |
 Andrés Jablonca|18-06-2025|-|-Avances en pruebas de carga con Jmeter|1 hrs|Hito 5|
 Andrés Jablonca<br> Isaias Carte|19-06-2025|-|-Creación casos Jmeter <br> -Registro pruebas Jmeter y justificación |4 hrs|Hito 5|
+Claudio Jiménez|20-06-2025|-|-Inspección con Sonarqube y correción de los issues de confiabilidad y seguridad de la aplicación|2 hrs|Hito 5|
