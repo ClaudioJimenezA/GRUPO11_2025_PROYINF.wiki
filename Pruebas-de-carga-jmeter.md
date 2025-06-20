@@ -11,7 +11,7 @@ Se implementó esta prueba simulando a 150 usuarios intentando 'logearse' en un 
 ## _Gráfico del Average Response Time (ART) a lo largo del plazo definido_
 ![login 150user 30s](https://github.com/user-attachments/assets/9e07e2f9-78b6-42c8-9806-a592941158b3)
 ## _Justificación resultados_
-Podemos observar que el ART en su mayoría no supera el tiempo esperado, por lo que se puede concluir que el servidor soporta una carga de ~5 usuarios logeandose por segundo.
+Podemos observar que el ART en su mayoría no supera el tiempo esperado, por lo que se puede concluir que el servidor soporta en gran medida una carga total de 150 usuarios logeandose a lo largo de 30 segundos.
 <hr>
 
 ## Prueba 2: "Bombardeo" de acceso a boletín
@@ -27,7 +27,7 @@ Se implementó esta prueba simulando a 100 usuarios intentando acceder a un bole
 ![acceder boletin 100user 25s](https://github.com/user-attachments/assets/ecf708fb-8a5d-42e2-b2f8-1d7c3b474197)
 
 ## _Justificación resultados_
-Podemos observar que el ART en la primera mitad del plazo no supera el tiempo esperado, sin embargo llega un punto en donde la carga de accesos al endpoint es demasiada, por lo cual el ART comienza a superar el tiempo esperado, por lo que se puede concluir que para cargas de ~ 4 usuarios por segundo, la página no responde de la manera esperada.
+Podemos observar que el ART en la primera mitad del plazo no supera el tiempo esperado, sin embargo llega un punto en donde la carga de accesos al endpoint es demasiada, por lo cual el ART comienza a superar el tiempo esperado, entonces se puede concluir que para cargas de 100 usuarios a lo largo de 25 segundos, la página no responde de la manera esperada.
 
 <hr>
 
@@ -41,7 +41,7 @@ Se implementó esta prueba simulando a 50 usuarios intentando publicar una fuent
 ## _Gráfico del Average Response Time a lo largo del plazo definido_
 ![subir boletin 50user 10s](https://github.com/user-attachments/assets/a430089e-6702-458d-a89a-4ad1a97fe1dc)
 ## _Justificación resultados_
-Podemos observar que el ART no supera el tiempo esperado, por lo que se puede concluir que el servidor soporta perfectamente una carga de ~5 usuarios publicando fuentes por segundo.
+Podemos observar que el ART no supera el tiempo esperado, por lo que se puede concluir que el servidor soporta perfectamente una carga de 50 usuarios publicando fuentes a lo largo de 10 segundos.
 
 <hr>
 
