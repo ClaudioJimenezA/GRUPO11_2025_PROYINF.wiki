@@ -42,3 +42,7 @@ Se implementó esta prueba simulando a 50 usuarios intentando publicar una fuent
 ![subir boletin 50user 10s](https://github.com/user-attachments/assets/a430089e-6702-458d-a89a-4ad1a97fe1dc)
 ## _Justificación resultados_
 Podemos observar que el ART no supera el tiempo esperado, por lo que se puede concluir que el servidor soporta perfectamente una carga de ~5 usuarios publicando fuentes por segundo.
+
+<hr>
+
+### Todas estas imágenes e incluso el archivo jmx que incluye dichas pruebas, se pueden encontrar [aquí](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/tree/main/codigo_proyecto/loadtests).
