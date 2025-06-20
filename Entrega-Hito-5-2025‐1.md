@@ -4,16 +4,16 @@ En esta sección dejamos consolidado todo el trabajo realizado para la entrega d
 
 ## Nueva escala de Story Points y reestimación de las HU
 
-* [Nueva escala Story Points](Nueva-escala-Story-Points)
+* [Ver entrada](Nueva-escala-Story-Points)
 
 ## Inspección de nuestro código mediante la herramienta de SonarQube
 
-* [Inspección con Sonarqube](Inspeccion-sonarqube)
+* [Ver entrada](Inspeccion-sonarqube)
 
 ## Pruebas de carga realizadas con el software de Apache JMeter
 
-* [Pruebas de carga con JMeter](Pruebas-de-carga-jmeter)
+* [Ver entrada](Pruebas-de-carga-jmeter)
 
 ## Actualización del trabajo realizado durante el hito:
 
-* [Registros del trabajo realizado](Registro-de-trabajo-realizado-2025-1)
+* [Ver entrada](Registro-de-trabajo-realizado-2025-1)
