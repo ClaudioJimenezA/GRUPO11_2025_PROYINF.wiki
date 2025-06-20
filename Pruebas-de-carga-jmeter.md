@@ -45,4 +45,4 @@ Podemos observar que el ART no supera el tiempo esperado, por lo que se puede co
 
 <hr>
 
-### Todas estas imágenes e incluso el archivo jmx que incluye dichas pruebas, se pueden encontrar [aquí](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/tree/main/codigo_proyecto/loadtests).
+* Todas estas imágenes e incluso el archivo jmx que incluye dichas pruebas, se pueden encontrar [aquí](https://github.com/ClaudioJimenezA/GRUPO11_2025_PROYINF/tree/main/codigo_proyecto/loadtests).
