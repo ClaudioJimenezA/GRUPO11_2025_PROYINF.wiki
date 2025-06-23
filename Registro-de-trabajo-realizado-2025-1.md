@@ -18,4 +18,4 @@ Integrante(s) | Fecha de registro | HU asociada | Descripción del trabajo reali
 -Isaias Carte |18-06-2025|-|-Creación nueva escala Story Points y justificación <br> - Re-estimación HUs y justificación |1 hrs| Hito 5 |
 -Andrés Jablonca|18-06-2025|-|-Avances en pruebas de carga con Jmeter|1 hrs|Hito 5|
 -Andrés Jablonca <br>-Isaias Carte|19-06-2025|-|-Creación y ejecución de casos en Jmeter <br> -Registro resultados de Jmeter y justificación |4 hrs|Hito 5|
--Claudio Jiménez|20-06-2025|-|-Inspección con Sonarqube y correción de los issues de confiabilidad y seguridad de la aplicación|4 hrs|Hito 5|
+-Claudio Jiménez|20-06-2025|-|-Inspección con Sonarqube y correción de los issues de confiabilidad, seguridad y mantenabilidad de la aplicación|4 hrs|Hito 5|
