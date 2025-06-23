@@ -33,7 +33,7 @@ A continuación se muestran los resultados que nos entrega la inspección de Son
 Luego de arreglar los issues anteriores, también atendimos los issues de mantebillidad, que en su mayoria se trataba de código duplicado, codigo comentado y funciones y clases que no se usaban.
 Aqui tenemos el status antes de los arreglos:
 ![mantenability issues](https://github.com/user-attachments/assets/b8f43bee-f837-4d57-a93e-9ba8607e96b9)
-Aqui hay evidencia de uno de los arreglos al eliminar una clase redundante:
+Aqui hay evidencia de uno de los arreglos al eliminar una clase redundante (GestorFuentes):
 ![fix mantenability](https://github.com/user-attachments/assets/4da05772-79db-45dd-bad6-f41e4f72d942)
 Y aqui el status final de la inspección final del proyecto:
 ![status_issues_final](https://github.com/user-attachments/assets/485395bb-0a55-4e24-be11-88300226db31)
